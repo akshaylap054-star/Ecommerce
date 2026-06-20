@@ -1,0 +1,10 @@
+Django>=4.2
+gunicorn
+qrcode[pill]
+Pillow
+django-crispy-forms
+whitenoise
+django-allauth
+requests
+PyJWT
+cryptography
